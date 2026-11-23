@@ -18,7 +18,7 @@
 
 ### 💼 Professional Overview
 
-I am an **AI Engineer** specializing in building production-grade **Retrieval-Augmented Generation (RAG) systems**, **LLM-powered autonomous agents**, and **real-time voice AI architectures**. Currently engineering intelligent systems at **Emorphis Technologies**, I architect robust retrieval pipelines, multi-agent workflows with LangGraph, and high-throughput async backends with FastAPI—consistently cutting hallucination rates and scaling inference in production.
+I am an **AI Engineer** specializing in building production-grade **Retrieval-Augmented Generation (RAG) systems**, **LLM-powered autonomous agents**, and **real-time voice AI architectures**, I architect robust retrieval pipelines, multi-agent workflows with LangGraph, and high-throughput async backends with FastAPI—consistently cutting hallucination rates and scaling inference in production.
 
 - 🧠 **Core Competencies:** Production RAG, multi-agent state machines, low-latency Voice AI, Model Context Protocol (MCP), and multimodal analytics.
 - 🏆 **Recognition:** Winner of 45-Day AI Innovation Challenge; Open-source contributor with 150+ monthly PyPI package downloads.
@@ -85,7 +85,6 @@ class AIEngineer:
 * **Real-Time Telecom Voice AI:** Built an end-to-end conversational call-system using Asterisk, Vosk STT, XTTS, and local LLaMA 3.2 7B models via Ollama with low-latency audio streaming.
 * **Multimodal Clinical Analysis:** Integrated Gemini's vision-language models to parse complex ECG, EGM, and CIED transmission documents, combining risk-scoring engines with automated SOAP clinical note synthesis.
 
----
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24&height=100&section=footer" width="100%" />
 </p>
