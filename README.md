@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="mailto:samagra44@gmail.com"><img src="https://img.shields.io/badge/Email-samagra44%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://linkedin.com/in/samagra-shrivastava"><img src="https://img.shields.io/badge/LinkedIn-samagra--shrivastava-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/samagra-shrivastava-050a8b204/"><img src="https://img.shields.io/badge/LinkedIn-samagra--shrivastava-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/samagra44"><img src="https://img.shields.io/badge/GitHub-samagra44-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
   <img src="https://img.shields.io/badge/AWS-Certified_AI_Practitioner-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS Certified" />
   <img src="https://img.shields.io/badge/Anthropic-Claude_Platform_101-D97706?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Certified" />
@@ -16,7 +16,7 @@
 
 ---
 
-### 💼 Professional Overview
+### Professional Overview
 
 I am an **AI Engineer** specializing in building production-grade **Retrieval-Augmented Generation (RAG) systems**, **LLM-powered autonomous agents**, and **real-time voice AI architectures**, I architect robust retrieval pipelines, multi-agent workflows with LangGraph, and high-throughput async backends with FastAPI—consistently cutting hallucination rates and scaling inference in production.
 
@@ -26,7 +26,7 @@ I am an **AI Engineer** specializing in building production-grade **Retrieval-Au
 
 ---
 
-### 💻 System Profile & Spec
+### System Profile & Spec
 
 ```python
 # samagra_core.py
@@ -57,7 +57,7 @@ class AIEngineer:
 
 ---
 
-### 🛠️ Technical Arsenal
+### Technical Arsenal
 
 <p align="center">
   <a href="https://skillicons.dev">
