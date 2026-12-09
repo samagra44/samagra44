@@ -26,7 +26,7 @@ I am an **AI Engineer** specializing in building production-grade **Retrieval-Au
 
 ---
 
-### System Profile & Spec
+### Profile
 
 ```python
 # samagra_core.py
